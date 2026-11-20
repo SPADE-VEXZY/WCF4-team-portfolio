@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 727" width="1024" height="727" fill="none">
+  <defs>
+    <filter id="honey-glow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#E5A015" flood-opacity="0.25" />
+    </filter>
+  </defs>
+  <g fill="#FAB938" stroke="#E6A320" stroke-width="1.2" filter="url(#honey-glow)">
+    <!-- Left Dot -->
+    <circle cx="364" cy="171" r="14.5" />
+
+    <!-- Left Outer Stripe -->
+    <path d="M 304 234 L 332 234 Q 338 234 336 240 L 242 334 Q 240 336 234 336 L 210 336 Q 204 336 206 330 L 300 236 Q 302 234 308 234 Z" />
+
+    <!-- Left Inner Stripe -->
+    <path d="M 370 234 L 398 234 Q 404 234 402 240 L 308 334 Q 306 336 300 336 L 276 336 Q 270 336 272 330 L 366 236 Q 368 234 374 234 Z" />
+
+    <!-- Right Dot -->
+    <circle cx="767" cy="176" r="14.5" />
+
+    <!-- Right Inner Stripe -->
+    <path d="M 684 234 L 712 234 Q 718 234 716 240 L 622 334 Q 620 336 614 336 L 590 336 Q 584 336 586 330 L 680 236 Q 682 234 688 234 Z" />
+
+    <!-- Right Outer Stripe -->
+    <path d="M 750 234 L 778 234 Q 784 234 782 240 L 688 334 Q 686 336 680 336 L 656 336 Q 650 336 652 330 L 746 236 Q 748 234 754 234 Z" />
+  </g>
+</svg>

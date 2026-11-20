@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg-grad-3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#051921"/>
+      <stop offset="100%" stop-color="#0A0B14"/>
+    </linearGradient>
+    <pattern id="screentone-3" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="1.5" fill="#00F0FF" opacity="0.35"/>
+    </pattern>
+  </defs>
+  <!-- Background -->
+  <rect width="400" height="400" fill="url(#bg-grad-3)"/>
+  <rect width="400" height="400" fill="url(#screentone-3)"/>
+  <!-- Cyber Circuit Speed Lines -->
+  <path d="M50,0 L200,180 L80,400 Z M350,0 L200,180 L320,400 Z" fill="#00F0FF" opacity="0.1"/>
+  <!-- Halo / Badge Ring -->
+  <circle cx="200" cy="200" r="145" fill="none" stroke="#00F0FF" stroke-width="4" stroke-dasharray="12 4"/>
+
+  <!-- Character Silhouette & Body -->
+  <!-- Tactical Tech Vest / Jacket -->
+  <path d="M80,400 C95,310 135,270 200,270 C265,270 305,310 320,400 Z" fill="#121624" stroke="#000" stroke-width="4"/>
+  <path d="M140,290 L200,340 L260,290 L240,400 L160,400 Z" fill="#00F0FF" opacity="0.8" stroke="#000" stroke-width="3"/>
+  <!-- Neck -->
+  <rect x="180" y="220" width="40" height="55" fill="#FCE2CE" stroke="#000" stroke-width="3"/>
+  <path d="M180,245 L220,245 L200,275 Z" fill="#E2B193"/>
+
+  <!-- Face -->
+  <polygon points="145,170 200,240 255,170 245,130 155,130" fill="#FFF0E3" stroke="#000" stroke-width="4"/>
+  
+  <!-- Left Eye (Focused) -->
+  <path d="M162,168 L184,170 L178,174 L164,172 Z" fill="#1B1C28" stroke="#000" stroke-width="2"/>
+  <circle cx="174" cy="171" r="3.5" fill="#00F0FF"/>
+  <path d="M158,158 L186,162" stroke="#000" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Right Eye (Cyber Scanner Monocle / HUD) -->
+  <rect x="214" y="156" width="34" height="26" rx="4" fill="#00F0FF" opacity="0.4" stroke="#00F0FF" stroke-width="2.5"/>
+  <circle cx="231" cy="169" r="6" fill="#00F0FF" opacity="0.8"/>
+  <circle cx="231" cy="169" r="2" fill="#FFFFFF"/>
+  <path d="M214,156 L248,182 M214,182 L248,156" stroke="#00F0FF" stroke-width="0.8" opacity="0.6"/>
+  <!-- Monocle Strap -->
+  <path d="M248,168 L265,165" stroke="#00F0FF" stroke-width="2"/>
+
+  <!-- Nose & Determined Mouth -->
+  <path d="M198,186 L202,192 L196,194" stroke="#DCA284" stroke-width="2" fill="none"/>
+  <path d="M188,212 L212,212" stroke="#000" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Spiky Dynamic Anime Hair (Engine / Speed) -->
+  <path d="M135,140 L115,100 L145,95 L135,65 L170,75 L180,40 L210,60 L235,35 L245,70 L275,60 L265,95 L290,110 L265,140 Z" fill="#1A1C29" stroke="#000" stroke-width="4"/>
+  <!-- Foreground Hair Spikes -->
+  <path d="M142,125 L160,158 L168,135 L190,165 L200,130 L218,160 L230,132 L250,150 L255,120 Z" fill="#282D42" stroke="#000" stroke-width="3"/>
+  <polygon points="175,55 185,90 200,65" fill="#00F0FF" opacity="0.5"/>
+
+  <!-- Manga Kanji Badge Overlay -->
+  <g transform="translate(20, 20)">
+    <rect width="65" height="26" fill="#00F0FF" stroke="#000" stroke-width="2" transform="skewX(-10)"/>
+    <text x="8" y="18" fill="#000000" font-family="'Dela Gothic One', sans-serif" font-size="12" font-weight="900">機関士</text>
+  </g>
+  <g transform="translate(300, 350)">
+    <rect width="80" height="26" fill="#000000" stroke="#00F0FF" stroke-width="2" transform="skewX(-10)"/>
+    <text x="8" y="18" fill="#00F0FF" font-family="'Bebas Neue', sans-serif" font-size="16" letter-spacing="1">SSR // ENGINE</text>
+  </g>
+</svg>

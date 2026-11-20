@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg-grad-4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#210815"/>
+      <stop offset="100%" stop-color="#0E0F17"/>
+    </linearGradient>
+    <pattern id="screentone-4" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="1.5" fill="#FF103F" opacity="0.3"/>
+    </pattern>
+  </defs>
+  <!-- Background -->
+  <rect width="400" height="400" fill="url(#bg-grad-4)"/>
+  <rect width="400" height="400" fill="url(#screentone-4)"/>
+  <!-- Manga Magic Sakura / Sparkle Elements -->
+  <polygon points="200,30 205,45 220,50 205,55 200,70 195,55 180,50 195,45" fill="#FF103F" opacity="0.4"/>
+  <polygon points="60,120 63,130 75,135 63,140 60,150 57,140 45,135 57,130" fill="#FFE500" opacity="0.5"/>
+  <polygon points="340,110 343,120 355,125 343,130 340,140 337,130 325,125 337,120" fill="#FF103F" opacity="0.4"/>
+  <!-- Halo / Badge Ring -->
+  <circle cx="200" cy="200" r="145" fill="none" stroke="#FF103F" stroke-width="4" stroke-dasharray="8 8"/>
+
+  <!-- Character Silhouette & Body -->
+  <!-- Creative Robe / Kimono-inspired Jacket -->
+  <path d="M75,400 C90,315 130,275 200,275 C270,275 310,315 325,400 Z" fill="#1C1825" stroke="#000" stroke-width="4"/>
+  <path d="M140,290 L200,340 L260,290 L245,400 L155,400 Z" fill="#FF103F" stroke="#000" stroke-width="3"/>
+  <path d="M170,300 L200,335 L230,300" stroke="#FFE500" stroke-width="3" fill="none"/>
+  <!-- Neck -->
+  <rect x="182" y="225" width="36" height="55" fill="#FCE2CE" stroke="#000" stroke-width="3"/>
+  <path d="M182,250 L218,250 L200,275 Z" fill="#E5B29B"/>
+
+  <!-- Flowing Hair Back -->
+  <path d="M100,160 C80,260 100,370 120,400 L145,400 C130,340 120,250 135,180 Z" fill="#291F2B" stroke="#000" stroke-width="3"/>
+  <path d="M300,160 C320,260 300,370 280,400 L255,400 C270,340 280,250 265,180 Z" fill="#291F2B" stroke="#000" stroke-width="3"/>
+
+  <!-- Face -->
+  <polygon points="148,165 200,238 252,165 242,125 158,125" fill="#FFF2E6" stroke="#000" stroke-width="4"/>
+  
+  <!-- Eyes (Artistic & Elegant) -->
+  <path d="M162,166 Q174,160 186,167" stroke="#000" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <circle cx="173" cy="172" r="5" fill="#800D28"/>
+  <circle cx="173" cy="172" r="3" fill="#FF103F"/>
+  <circle cx="175" cy="170" r="1.5" fill="#FFF"/>
+
+  <path d="M214,167 Q226,160 238,166" stroke="#000" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <circle cx="227" cy="172" r="5" fill="#800D28"/>
+  <circle cx="227" cy="172" r="3" fill="#FF103F"/>
+  <circle cx="229" cy="170" r="1.5" fill="#FFF"/>
+
+  <!-- Eyebrows -->
+  <path d="M160,154 Q172,150 184,155" stroke="#381D29" stroke-width="2.5" fill="none"/>
+  <path d="M216,155 Q228,150 240,154" stroke="#381D29" stroke-width="2.5" fill="none"/>
+
+  <!-- Nose & Gentle Smile -->
+  <circle cx="200" cy="188" r="1.5" fill="#CCA08A"/>
+  <path d="M192,206 Q200,212 208,206" stroke="#000" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+  <!-- Creative Feather / Stylus Hairpin -->
+  <path d="M255,100 L285,70 L290,75 L260,110 Z" fill="#FFE500" stroke="#000" stroke-width="2"/>
+  <circle cx="258" cy="105" r="5" fill="#FF103F" stroke="#000" stroke-width="1.5"/>
+
+  <!-- Front Hair & Sweeping Fringe -->
+  <path d="M142,125 C132,155 145,175 150,195 L160,140 L180,180 L195,130 L212,180 L225,135 L245,190 L255,135 C265,160 268,185 266,200 L268,125 Z" fill="#3D293C" stroke="#000" stroke-width="3"/>
+  <path d="M175,90 L182,125 L190,95 Z" fill="#FF103F" opacity="0.6"/>
+
+  <!-- Manga Kanji Badge Overlay -->
+  <g transform="translate(20, 20)">
+    <rect width="65" height="26" fill="#FF103F" stroke="#000" stroke-width="2" transform="skewX(-10)"/>
+    <text x="8" y="18" fill="#FFFFFF" font-family="'Dela Gothic One', sans-serif" font-size="12" font-weight="900">召喚士</text>
+  </g>
+  <g transform="translate(295, 350)">
+    <rect width="85" height="26" fill="#000000" stroke="#FF103F" stroke-width="2" transform="skewX(-10)"/>
+    <text x="8" y="18" fill="#FFE500" font-family="'Bebas Neue', sans-serif" font-size="16" letter-spacing="1">SSR // CREATIVE</text>
+  </g>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg-grad-1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A0B12"/>
+      <stop offset="100%" stop-color="#0D0E15"/>
+    </linearGradient>
+    <pattern id="screentone-1" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="1.5" fill="#FF103F" opacity="0.35"/>
+    </pattern>
+  </defs>
+  <!-- Background -->
+  <rect width="400" height="400" fill="url(#bg-grad-1)"/>
+  <rect width="400" height="400" fill="url(#screentone-1)"/>
+  <!-- Manga Speed Sunburst -->
+  <path d="M0,0 L180,200 L0,120 Z M400,0 L220,200 L400,100 Z M0,400 L180,240 L0,280 Z M400,400 L220,240 L400,320 Z" fill="#FF103F" opacity="0.15"/>
+  <!-- Halo / Badge Ring -->
+  <circle cx="200" cy="200" r="145" fill="none" stroke="#FF103F" stroke-width="4" stroke-dasharray="8 6"/>
+  
+  <!-- Character Silhouette & Body -->
+  <!-- Shoulders & High Collar Coat -->
+  <path d="M80,400 C95,310 135,270 200,270 C265,270 305,310 320,400 Z" fill="#141520" stroke="#000" stroke-width="4"/>
+  <path d="M140,290 L200,340 L260,290 L230,400 L170,400 Z" fill="#FF103F" stroke="#000" stroke-width="3"/>
+  <!-- Inner Shirt / Tie -->
+  <polygon points="190,300 210,300 205,380 195,380" fill="#000"/>
+  <!-- Neck -->
+  <rect x="180" y="220" width="40" height="55" fill="#F8D3B8" stroke="#000" stroke-width="3"/>
+  <path d="M180,245 L220,245 L200,275 Z" fill="#E2B193"/>
+
+  <!-- Face -->
+  <polygon points="145,170 200,240 255,170 245,130 155,130" fill="#FCE2CE" stroke="#000" stroke-width="4"/>
+  <!-- Eyes & Eyebrows (Determined Leader) -->
+  <path d="M160,165 L182,168 L178,172 L162,170 Z" fill="#1B1C28" stroke="#000" stroke-width="2"/>
+  <circle cx="172" cy="170" r="3" fill="#FF103F"/>
+  <path d="M218,168 L240,165 L238,170 L222,172 Z" fill="#1B1C28" stroke="#000" stroke-width="2"/>
+  <circle cx="228" cy="170" r="3" fill="#FF103F"/>
+  <!-- Confident Eyebrows -->
+  <path d="M156,156 L184,160" stroke="#000" stroke-width="3" stroke-linecap="round"/>
+  <path d="M216,160 L244,156" stroke="#000" stroke-width="3" stroke-linecap="round"/>
+  <!-- Nose & Smirk -->
+  <path d="M198,185 L202,192 L196,194" stroke="#DCA284" stroke-width="2" fill="none"/>
+  <path d="M188,210 Q202,216 216,208" stroke="#000" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <!-- Stylish Red Tech Eyewear / Phantom Mask Accent -->
+  <path d="M148,158 L190,162 L200,165 L210,162 L252,158 L248,176 L208,178 L200,175 L192,178 L152,176 Z" fill="none" stroke="#FF103F" stroke-width="3"/>
+
+  <!-- Dark Layered Anime Hair -->
+  <path d="M140,140 C130,90 160,70 200,65 C250,65 275,95 265,145 C250,120 235,115 220,135 C205,110 180,120 170,145 C160,125 145,130 140,140 Z" fill="#181A25" stroke="#000" stroke-width="4"/>
+  <!-- Foreground Hair Bangs -->
+  <path d="M145,120 L162,155 L168,135 L185,160 L195,130 L212,158 L222,132 L245,150 L250,118 Z" fill="#24283B" stroke="#000" stroke-width="3"/>
+  <path d="M180,85 L188,125 L196,95 Z" fill="#FF103F" opacity="0.6"/>
+
+  <!-- Manga Kanji Badge Overlay -->
+  <g transform="translate(20, 20)">
+    <rect width="65" height="26" fill="#FF103F" stroke="#000" stroke-width="2" transform="skewX(-10)"/>
+    <text x="8" y="18" fill="#FFFFFF" font-family="'Dela Gothic One', sans-serif" font-size="12" font-weight="900">司令塔</text>
+  </g>
+  <g transform="translate(305, 350)">
+    <rect width="75" height="26" fill="#000000" stroke="#FF103F" stroke-width="2" transform="skewX(-10)"/>
+    <text x="8" y="18" fill="#FFE500" font-family="'Bebas Neue', sans-serif" font-size="16" letter-spacing="1">SSR // LEAD</text>
+  </g>
+</svg>
