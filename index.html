@@ -2,125 +2,259 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>MCF4 — Frontend Developer Team</title>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>アニマンガヘブン — Immerse in Anime &amp; Manga [Animanga Heaven]</title>
+  <meta name="description" content="Animanga Heaven is your warm, sunny anime streaming and manga discovery haven. Immerse in beloved anime episodes and manga chapters with Liza." />
+
+  <!-- Google Fonts: Outfit (Geometric Display & Clean Body), Zen Maru Gothic (Japanese Rounded), Gochi Hand (Signature Playful Script) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Outfit:wght@400;500;600;700;800;900&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css" />
 </head>
-<body>
-  <header class="nav">
-    <div class="nav-inner">
-      <a class="logo" href="#home">MCF4</a>
-      <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#team">Our Team</a>
-        <a href="#contact">Contact</a>
-      </nav>
+<body class="anime-warm-theme">
+
+  <!-- Full-Bleed Warm Sunny Wallpaper Background Layers -->
+  <div class="wallpaper-bg" aria-hidden="true"></div>
+  <div class="wallpaper-bokeh" aria-hidden="true"></div>
+
+  <!-- MAIN APPLICATION VIEWPORT (1:1 PIXEL-FOR-PIXEL REPLICA OF ORIGINAL PHOTO) -->
+  <main class="animanga-app-viewport" id="app-root">
+
+    <!-- TOP HEADER BAR -->
+    <header class="app-header" id="top-nav">
+      <div class="header-inner">
+        <!-- Left: Japanese Brand Wordmark -->
+        <a href="#home" class="brand-link" title="アニマンガヘブン">
+          <span class="logo-kanji">アニマンガヘブン</span>
+        </a>
+
+        <!-- Right: Search Pill, Bell Icon, Profile Pill (Strictly matching OG photo) -->
+        <div class="header-right">
+          <!-- Search Pill -->
+          <div class="search-pill">
+            <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="text" id="animanga-search-input" placeholder="Search" class="search-input" aria-label="Search anime and manga titles">
+          </div>
+
+          <!-- Notification Bell Button -->
+          <button id="notify-btn" class="circle-btn" aria-label="Notifications" title="Notifications">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+              <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+            </svg>
+          </button>
+
+          <!-- User Profile Pill (Hi,liza + Avatar) -->
+          <div class="user-pill">
+            <span class="user-greeting">Hi,liza</span>
+            <img src="assets/animanga_character.png" alt="Liza Profile Avatar" width="32" height="32" class="user-avatar">
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- MIDDLE HERO STAGE (Nav, Headline, Golden Stripes & Mascot) -->
+    <section class="hero-stage" aria-label="Hero Stage">
+
+      <!-- Left: Vertical Pill Navigation Stack -->
+      <aside class="nav-stack-column">
+        <nav class="vertical-pill-stack" aria-label="Primary Navigation">
+          <button class="nav-pill active" data-tab="home">Home</button>
+          <button class="nav-pill" data-tab="genres">Genres</button>
+          <button class="nav-pill" data-tab="latest">Latest</button>
+          <button class="nav-pill" data-tab="popular">Popular</button>
+          <button class="nav-pill" data-tab="library">My Library</button>
+        </nav>
+      </aside>
+
+      <!-- Center-Left: Bold Modern Headline -->
+      <div class="headline-container">
+        <h1 class="hero-headline">
+          <span class="headline-line1">Immerse in</span>
+          <span class="headline-line2">Anime &amp;</span>
+          <span class="headline-line3">Manga</span>
+        </h1>
+      </div>
+
+      <!-- Symmetrical Honey Yellow Diagonal Stripes & Dots Graphics (Exact 1:1 Vector SVG matching OG photo) -->
+      <div class="golden-graphics-layer" aria-hidden="true">
+        <svg class="golden-stripes-svg" viewBox="0 0 1024 727" preserveAspectRatio="xMidYMid meet">
+          <defs>
+            <filter id="honey-glow" x="-15%" y="-15%" width="130%" height="130%">
+              <feDropShadow dx="0" dy="2.5" stdDeviation="3.5" flood-color="#E5A015" flood-opacity="0.25" />
+            </filter>
+          </defs>
+          <g fill="#FAB938" stroke="#E6A320" stroke-width="1.2" filter="url(#honey-glow)">
+            <!-- Left Dot -->
+            <circle cx="364" cy="171" r="14.5" />
+
+            <!-- Left Outer Stripe -->
+            <path d="M 304 234 L 332 234 Q 338 234 336 240 L 242 334 Q 240 336 234 336 L 210 336 Q 204 336 206 330 L 300 236 Q 302 234 308 234 Z" />
+
+            <!-- Left Inner Stripe -->
+            <path d="M 370 234 L 398 234 Q 404 234 402 240 L 308 334 Q 306 336 300 336 L 276 336 Q 270 336 272 330 L 366 236 Q 368 234 374 234 Z" />
+
+            <!-- Right Dot -->
+            <circle cx="767" cy="176" r="14.5" />
+
+            <!-- Right Inner Stripe -->
+            <path d="M 684 234 L 712 234 Q 718 234 716 240 L 622 334 Q 620 336 614 336 L 590 336 Q 584 336 586 330 L 680 236 Q 682 234 688 234 Z" />
+
+            <!-- Right Outer Stripe -->
+            <path d="M 750 234 L 778 234 Q 784 234 782 240 L 688 334 Q 686 336 680 336 L 656 336 Q 650 336 652 330 L 746 236 Q 748 234 754 234 Z" />
+          </g>
+        </svg>
+      </div>
+
+    </section>
+
+    <!-- Center Mascot Character (Liza in Honeybee Hoodie) grounded directly behind Card 2 -->
+    <div class="mascot-stage" aria-hidden="true">
+      <img src="assets/animanga_character.png" alt="Liza Honeybee Anime Girl Mascot" class="mascot-img" width="560" height="560">
     </div>
-  </header>
 
-  <main>
-    <!-- HOME -->
-    <section id="home" class="section hero reveal">
-      <div class="inner">
-        <h1>We are <span>MCF4</span></h1>
-        <p class="lead">A passionate team of <strong>frontend developers</strong> crafting creative and functional digital experiences.</p>
-        <div class="cta">
-          <a href="#team" class="btn primary">Meet the Team</a>
-          <a href="#contact" class="btn ghost">Contact Us</a>
+    <!-- SIGNATURE BOTTOM BENTO CARDS (3 COLUMNS SPANNING FULL WIDTH) -->
+    <section class="bottom-bento-section" aria-label="Quick Highlights">
+      <div class="bottom-bento-grid">
+
+        <!-- Card 1 (Left): Explore, Read, and ENJOY (Wide Panel) -->
+        <div class="bento-glass-card bento-card-left">
+          <div class="bento-card-top">
+            <span class="bento-intro-label">Explore, Read, and</span>
+            <img src="assets/enjoy_clean.png" alt="ENJOY" class="bento-enjoy-img" width="138" height="52">
+          </div>
+          <button class="pill-action-btn" id="btn-explore-pill">
+            <span class="pill-action-text">Let's Explore</span>
+            <span class="yellow-arrow-circle" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </span>
+          </button>
         </div>
-      </div>
-    </section>
 
-    <!-- ABOUT -->
-    <section id="about" class="section reveal">
-      <div class="inner">
-        <h2>About <span>Us</span></h2>
-        <p class="lead">MCF4 is a team of five developers who share one goal — to design and build modern, aesthetic, and high-performance web applications.  
-        We combine creativity and technology to bring ideas to life.</p>
-      </div>
-    </section>
+        <!-- Card 2 (Center Bento Module): Complete 120 Episodes & 350 Chapters Read -->
+        <div class="bento-center-module">
+          <!-- Left Half: Complete 120 Episodes Frosted Glass -->
+          <div class="bento-stat-glass">
+            <span class="stat-kicker-label">Complete</span>
+            <span class="stat-white-pill">
+              <span class="stat-val-group">
+                <span class="stat-val-large">120</span>
+                <span class="stat-unit-text">Episodes</span>
+              </span>
+              <button class="mini-yellow-circle" id="btn-episodes-mini" aria-label="View 120 Episodes">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </button>
+            </span>
+          </div>
 
-    <!-- SKILLS -->
-    <section id="skills" class="section reveal">
-      <div class="inner">
-        <h2>Our <span>Skills</span></h2>
-        <div class="skills-grid">
-          <div class="skill">HTML</div>
-          <div class="skill">CSS / SCSS</div>
-          <div class="skill">JavaScript</div>
-          <div class="skill">React</div>
-          <div class="skill">Next.js</div>
-          <div class="skill">Tailwind CSS</div>
-          <div class="skill">UI / UX Design</div>
-          <div class="skill">Node.js</div>
-          <div class="skill">Git & GitHub</div>
-          <div class="skill">Responsive Design</div>
+          <!-- Right Half: 350 Chapters Read Solid White Card -->
+          <div class="bento-stat-white">
+            <div class="white-card-text">
+              <span class="white-card-num">350</span>
+              <span class="white-card-label">Chapters Read</span>
+            </div>
+            <button class="mini-yellow-circle btn-stat-corner" id="btn-chapters-mini" aria-label="View 350 Chapters Read">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </button>
+          </div>
         </div>
-      </div>
-    </section>
 
-    <!-- TEAM -->
-    <section id="team" class="section reveal">
-      <div class="inner">
-        <h2>Meet <span>Our Team</span></h2>
-        <div class="team-grid">
-
-          <div class="member">
-            <img src="https://i.pinimg.com/564x/15/8a/86/158a86d815c41d574da75ef0df835d17.jpg" alt="Min Thu Khant">
-            <h3>Min Thu Khant</h3>
-            <p class="role">Frontend Developer • UI Crafter</p>
-            <p>Specializes in React, Next.js, and Tailwind CSS. Focused on pixel-perfect design and animation.</p>
+        <!-- Card 3 (Right): Stream Anime and ENJOY (Compact Panel) -->
+        <div class="bento-glass-card bento-card-right">
+          <div class="bento-card-top">
+            <span class="bento-intro-label">Stream Anime and</span>
+            <img src="assets/enjoy_clean.png" alt="ENJOY" class="bento-enjoy-img" width="138" height="52">
           </div>
-
-          <div class="member">
-            <img src="https://i.pinimg.com/564x/d4/4a/61/d44a61f0c25c03b931c99d0d1a9b83c7.jpg" alt="Myat Mon Myint">
-            <h3>Myat Mon Myint</h3>
-            <p class="role">Frontend Developer • Designer</p>
-            <p>Skilled in HTML, CSS, and Figma. Creates smooth layouts and ensures responsive design quality.</p>
-          </div>
-
-          <div class="member">
-            <img src="https://i.pinimg.com/564x/f7/9e/df/f79edf44efae44b8af4a6532d72a1dd9.jpg" alt="Min Oake Soe Ping">
-            <h3>Min Oake Soe Ping</h3>
-            <p class="role">Frontend Engineer • JS Lover</p>
-            <p>Passionate about performance optimization and clean code using modern JavaScript and frameworks.</p>
-          </div>
-
-          <div class="member">
-            <img src="https://i.pinimg.com/564x/f8/8a/7c/f88a7cf59fa19a9a0dd72840eb6b47ce.jpg" alt="Su Yadi Soe">
-            <h3>Su Yadi Soe</h3>
-            <p class="role">Creative Developer</p>
-            <p>Brings creative design elements and interaction ideas to every project, merging art and logic.</p>
-          </div>
-
-          <div class="member">
-            <img src="https://i.pinimg.com/564x/92/0f/58/920f58b9db3913b8e69f4f5284c89193.jpg" alt="Min Thent Kyaw">
-            <h3>Min Thent Kyaw</h3>
-            <p class="role">Frontend Developer • Animator</p>
-            <p>Specialized in CSS animations and micro-interactions for dynamic, engaging user interfaces.</p>
-          </div>
-
+          <button class="pill-action-btn" id="btn-watch-stream">
+            <span class="pill-action-text">Watch</span>
+            <span class="yellow-arrow-circle" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </span>
+          </button>
         </div>
+
       </div>
     </section>
 
-    <!-- CONTACT -->
-    <section id="contact" class="section reveal">
-      <div class="inner">
-        <h2>Contact <span>Us</span></h2>
-        <p class="lead">Let’s collaborate to create something extraordinary.  
-        Reach out to discuss projects, partnerships, or creative ideas.</p>
-        <a href="mailto:admin@mcf4.teapos.shop" class="btn primary">admin@mcf4.teapos.shop</a>
-      </div>
-    </section>
   </main>
 
-  <footer class="footer">
-    <p>© 2025 MCF4 Team — Built with ❤️ & Creativity</p>
-  </footer>
+  <!-- INTERACTIVE STREAMING PLAYER MODAL (OPENS ON WATCH CLICK) -->
+  <dialog id="stream-player-modal" class="glass-dialog player-dialog" aria-labelledby="modal-player-title">
+    <div class="dialog-inner">
+      <div class="dialog-header">
+        <h2 id="modal-player-title" class="dialog-title">Stream Player</h2>
+        <button id="modal-player-close" class="dialog-close-btn" aria-label="Close player">✕</button>
+      </div>
+      <div class="player-stage">
+        <div class="player-screen" id="player-screen">
+          <img src="assets/posters/poster_honeybee.jpg" alt="Now Playing Preview" id="player-poster-preview" class="player-screen-poster">
+          <div class="player-overlay">
+            <button class="screen-play-btn" id="screen-play-btn" aria-label="Play Episode">▶</button>
+            <div class="player-stream-status" id="player-stream-status">Click to Play 4K Stream</div>
+          </div>
+        </div>
+        <div class="player-controls-row">
+          <div class="player-title-info">
+            <h3 id="player-anime-name" class="now-playing-title">Honeybee Chronicle — Episode 1</h3>
+            <span class="now-playing-audio">Japanese Audio [FLAC] • English Subtitles</span>
+          </div>
+          <div class="player-episode-picker">
+            <label for="ep-selector" class="ep-label">Episode:</label>
+            <select id="ep-selector" class="ep-select">
+              <option value="1">Ep 1: The Meadow Awakening</option>
+              <option value="2">Ep 2: Pollen &amp; Stardust</option>
+              <option value="3">Ep 3: Whispering Breezes</option>
+              <option value="4">Ep 4: Queen's Labyrinth</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- INTERACTIVE MANGA READER MODAL (OPENS ON LET'S EXPLORE CLICK) -->
+  <dialog id="manga-reader-modal" class="glass-dialog reader-dialog" aria-labelledby="modal-reader-title">
+    <div class="dialog-inner">
+      <div class="dialog-header">
+        <h2 id="modal-reader-title" class="dialog-title">Manga Reader &amp; Discovery</h2>
+        <button id="modal-reader-close" class="dialog-close-btn" aria-label="Close reader">✕</button>
+      </div>
+      <div class="reader-stage">
+        <div class="reader-page-viewport" id="reader-page-viewport">
+          <div class="manga-page-mock">
+            <h3 class="manga-ch-heading" id="manga-ch-heading">Chapter 1: The First Blossom</h3>
+            <p class="manga-text-quote">"When the morning sunbeams kiss the clover leaves, a little wing flutters in harmony with the wind..."</p>
+            <div class="manga-illustration-frame">
+              <img src="assets/animanga_character.png" alt="Manga panel illustration" class="manga-panel-img" width="220" height="220">
+            </div>
+            <div class="manga-page-number">Page 1 / 32</div>
+          </div>
+        </div>
+        <div class="reader-actions-row">
+          <button class="reader-btn" id="prev-page-btn">← Previous Page</button>
+          <span class="reader-counter" id="reader-counter">Chapter 1</span>
+          <button class="reader-btn" id="next-page-btn">Next Page →</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
 
   <script src="script.js"></script>
 </body>
